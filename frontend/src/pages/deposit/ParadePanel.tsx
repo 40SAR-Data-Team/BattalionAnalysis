@@ -42,7 +42,7 @@ function DepositForm({
   result: OutcomeNote | null;
   onSubmit: () => void;
   onCancel: () => void;
-  formRef: RefObject<HTMLFormElement>;
+  formRef: RefObject<HTMLFormElement | null>;
 }) {
   return (
     <Card
