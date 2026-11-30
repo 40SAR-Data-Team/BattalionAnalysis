@@ -13,10 +13,10 @@ export default defineConfig({
   build: {
     // ECharts is most of the bundle and changes far less often than the pages do, so it
     // is split out to keep it cached across deploys.
-    rollupOptions: {
+    rolldownOptions: {
       output: {
-        manualChunks: {
-          echarts: ['echarts'],
+        codeSplitting: {
+          groups: [{ name: 'echarts', test: /node_modules[\\/](echarts|zrender)[\\/]/ }],
         },
       },
     },

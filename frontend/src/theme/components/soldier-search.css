@@ -64,12 +64,6 @@
   outline: none;
 }
 
-/* The bar carries its own clear button; the browser's would make two. */
-.soldiersearch__input::-webkit-search-cancel-button {
-  -webkit-appearance: none;
-  appearance: none;
-}
-
 .soldiersearch__clear {
   display: inline-flex;
   align-items: center;

@@ -18,7 +18,8 @@
     "runner:service": "bun runner/scripts/service.ts"
   },
   "devDependencies": {
-    "@types/bun": "^1.4.2",
-    "typescript": "^5.7.0"
+    "@types/bun": "^1.4.5",
+    "@typescript/native": "npm:typescript@^7.0.2",
+    "typescript": "npm:@typescript/typescript6@^6.0.2"
   }
 }

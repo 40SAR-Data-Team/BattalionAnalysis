@@ -81,7 +81,8 @@ export function SoldierSearch({
         <input
           ref={inputRef}
           class="soldiersearch__input"
-          type="search"
+          type="text"
+          enterKeyHint="search"
           role="combobox"
           aria-label="Search for a soldier by 4D or name"
           aria-expanded={expanded}

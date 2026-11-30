@@ -57,7 +57,7 @@ export function nextRestartCount(prevCount: number, ranMs: number): number {
 }
 
 /** Whether a child exit should stop the supervisor rather than restart it. */
-export function isCleanExit(exitCode: number | null, signalCode: string | null | undefined): boolean {
+export function isCleanExit(exitCode: number | null, signalCode: NodeJS.Signals | number | null | undefined): boolean {
   return signalCode == null && exitCode !== null && CLEAN_EXIT_CODES.has(exitCode);
 }
 

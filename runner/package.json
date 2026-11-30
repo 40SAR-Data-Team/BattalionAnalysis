@@ -3,8 +3,8 @@
   "private": true,
   "type": "module",
   "dependencies": {
-    "@whiskeysockets/baileys": "^6.7.9",
-    "pino": "^9.5.0",
+    "@whiskeysockets/baileys": "6.7.24",
+    "pino": "^10.4.0",
     "qrcode-terminal": "^0.12.0"
   }
 }
