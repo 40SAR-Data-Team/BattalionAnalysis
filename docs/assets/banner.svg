@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="BattalionAnalysis: The battalion's daily personnel picture">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1e2d45" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b82f6" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="320" fill="#0f1b2d"/>
+  <rect width="1280" height="320" fill="url(#grid)"/>
+  <path d="M1000 250L1040 236L1080 242L1120 210L1160 218L1200 176L1240 150L1280 132V320H1000Z" fill="url(#area)"/>
+  <path d="M1000 250L1040 236L1080 242L1120 210L1160 218L1200 176L1240 150L1280 132" fill="none" stroke="#3b82f6" stroke-opacity=".6" stroke-width="3"/>
+  <g transform="translate(80 64)">
+    <rect width="192" height="192" rx="42" fill="#f5f7fa"/>
+    <g fill="#c7d2e4">
+      <rect x="40" y="100" width="22" height="50" rx="4"/>
+      <rect x="70" y="80" width="22" height="70" rx="4"/>
+      <rect x="100" y="88" width="22" height="62" rx="4"/>
+      <rect x="130" y="58" width="22" height="92" rx="4"/>
+    </g>
+    <path d="M51 90L81 70L111 78L141 44" fill="none" stroke="#2563eb" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="#2563eb"><circle cx="51" cy="90" r="6"/><circle cx="81" cy="70" r="6"/><circle cx="111" cy="78" r="6"/></g>
+    <circle cx="141" cy="44" r="9" fill="#2563eb" stroke="#f5f7fa" stroke-width="3"/>
+    <circle cx="66" cy="170" r="7" fill="#16a34a"/>
+    <circle cx="96" cy="170" r="7" fill="#dc2626"/>
+    <circle cx="126" cy="170" r="7" fill="#f59e0b"/>
+  </g>
+  <text x="320" y="166" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="68" font-weight="800" fill="#f1f5f9">BattalionAnalysis</text>
+  <text x="322" y="220" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" fill="#94a3b8">The battalion's daily personnel picture</text>
+</svg>
