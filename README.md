@@ -1,6 +1,13 @@
-# 40 SAR Personnel Dashboard
+<p align="center">
+  <img src="docs/assets/banner.svg" alt="BattalionAnalysis" width="100%">
+</p>
 
-[![codecov](https://codecov.io/gh/choonyongchan/BattalionDataAnalysis/graph/badge.svg)](https://codecov.io/gh/choonyongchan/BattalionDataAnalysis)
+<p align="center">
+  <a href="https://github.com/40SAR-Data-Team/BattalionAnalysis/actions/workflows/ci.yml"><img src="https://github.com/40SAR-Data-Team/BattalionAnalysis/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://codecov.io/gh/40SAR-Data-Team/BattalionAnalysis"><img src="https://codecov.io/gh/40SAR-Data-Team/BattalionAnalysis/graph/badge.svg" alt="Coverage"></a>
+</p>
+
+# 40 SAR Personnel Dashboard
 
 The battalion's daily personnel picture in one place: who filed a parade state, how many soldiers
 are present, who is on MC, MA, status or reporting sick, and how that is trending. It reads three
