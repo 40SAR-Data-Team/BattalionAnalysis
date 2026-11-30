@@ -15,7 +15,7 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: oven-sh/setup-bun@v2
       - run: bun install --frozen-lockfile
       - run: bun run typecheck
@@ -28,7 +28,7 @@ jobs:
           awk -F'|' '/All files/ { f=1; if ($2+0 < 80 || $3+0 < 80) { print "::error::Total coverage below 80% (funcs" $2 "lines" $3 ")"; exit 1 } } END { if (!f) { print "::error::No coverage summary found"; exit 1 } }' coverage.txt
         env:
           TEST_DATABASE_URL: ${{ secrets.TEST_DATABASE_URL }}
-      - uses: codecov/codecov-action@v5
+      - uses: codecov/codecov-action@v7
         with:
           files: ./coverage/lcov.info
           token: ${{ secrets.CODECOV_TOKEN }}
